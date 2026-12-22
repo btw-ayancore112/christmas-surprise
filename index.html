@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Christmas Magic 🎄</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Snowfall -->
+
+    <div id="snow-container"></div>
+
+
+    <!-- HERO SECTION -->
+
+    <header class="hero">
+
+        <h1>Merry Christmas! 🎄</h1>
+
+        <div class="christmas-tree">🎄</div>
+
+        <p>
+            Hi, I'm Ayan Mahata.
+
+            Wishing you a beautiful Christmas
+            filled with happiness, love and unforgettable memories.
+
+            This is my first website made using HTML, CSS and JavaScript.
+        </p>
+
+        <button class="main-button" onclick="openSurprise()">
+            Open Your Surprise ✨
+        </button>
+
+        <div id="surprise-message">
+
+            <h2>A Little Christmas Wish ❤️</h2>
+
+            <p>
+                May this Christmas bring you endless happiness,
+                beautiful memories and countless reasons to smile.
+            </p>
+
+            <h3>Keep Smiling! ✨</h3>
+
+        </div>
+
+    </header>
+
+
+    <!-- CHRISTMAS GIFTS -->
+
+    
+<section class="gift-section">
+    <h2>Three Little Mysteries 🎁</h2>
+    <p class="gift-intro">
+        Some surprises are better left unopened...
+        or perhaps not? ✨
+    </p>
+
+   
+<div class="gifts">
+
+    <div class="gift" onclick="openGift(0)">
+        <div class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-ribbon"></div>
+            <div class="gift-bow">🎀</div>
+            <div class="gift-body">🎁</div>
+        </div>
+    </div>
+
+    <div class="gift" onclick="openGift(1)">
+        <div class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-ribbon"></div>
+            <div class="gift-bow">🎀</div>
+            <div class="gift-body">🎁</div>
+        </div>
+    </div>
+
+    <div class="gift" onclick="openGift(2)">
+        <div class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-ribbon"></div>
+            <div class="gift-bow">🎀</div>
+            <div class="gift-body">🎁</div>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<!-- MYSTERIOUS UNIVERSE -->
+
+<div id="universeScene" class="universe-scene">
+    <button id="closeUniverse" class="close-universe">
+    ✕
+</button>
+
+    <canvas id="universeCanvas"></canvas>
+
+    <div class="universe-content" id="universeContent">
+
+        <p class="universe-subtitle">
+            A PLACE BEYOND IMAGINATION
+        </p>
+
+        <h1>Somewhere...</h1>
+
+        <p class="universe-hint">
+            Perhaps there's another world waiting for you.
+        </p>
+
+        <div class="portal-container" id="portalContainer">
+
+            <div class="portal-ring">
+                <div class="portal-inner"></div>
+            </div>
+
+            <p class="portal-instruction">
+                ✨ Touch the portal to enter ✨
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- DESTINATION -->
+
+    <div id="placeReveal" class="place-reveal">
+
+        <img
+            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2000&q=90"
+            alt="Beautiful mountain lake">
+
+        <div class="place-caption">
+
+            <span>A LITTLE ESCAPE</span>
+
+            <h2>Somewhere Beautiful.</h2>
+
+            <p>
+                Somewhere the sky feels closer,
+                the stars shine brighter,
+                and the world finally stands still.
+            </p>
+
+        </div>
+
+        <button id="returnUniverse">
+            Return to the universe ✨
+        </button>
+
+    </div>
+
+</div>
+
+
+<div id="giftExperience" class="gift-experience">
+    <button class="close-gift"
+        onclick="closeGift()">✕</button>
+
+    <div id="giftExperienceContent"></div>
+    <div id="universeScene" class="universe-scene"></div>
+</div>
+
+
+
+    <!-- CHRISTMAS WISHLIST -->
+
+    <section class="wishlist">
+
+        <h2>Christmas Wishlist 🎄</h2>
+
+        <p>A few little things to make Christmas more beautiful.</p>
+
+        <div class="wishlist-container">
+
+            <div class="wishlist-card">
+
+                <img src="images/chocolates.jpg" alt="Christmas Chocolates">
+
+                <h3>Sweet Chocolates 🍫</h3>
+
+                <p>
+                    A little sweetness for your Christmas!
+                </p>
+
+            </div>
+
+
+            <div class="wishlist-card">
+
+                <img src="images/toys.jpg" alt="Cute Toys">
+
+                <h3>Adorable Toys 🧸</h3>
+
+                <p>
+                    Because happiness comes in little packages.
+                </p>
+
+            </div>
+
+
+            <div class="wishlist-card">
+
+                <img src="images/dress.jpg" alt="Christmas Dress">
+
+                <h3>A Christmas Dress 👗</h3>
+
+                <p>
+                    Something beautiful for a beautiful occasion.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SPECIAL CORNER -->
+
+    <section class="special-corner">
+
+        <h2>❤️ A Little Something Special ❤️</h2>
+
+        <p>
+            I've kept something special here.
+        </p>
+
+        <h3>
+            Open only if you think you're special to me.
+        </h3>
+
+
+        <!-- ENVELOPE -->
+
+        <div class="envelope-wrapper">
+
+            <div class="envelope-scene" id="envelope-scene" onclick="openLetter()">
+
+                <!-- LETTER -->
+
+                <div class="letter" id="christmas-letter">
+
+                    <div class="letter-content">
+
+                        <h2>Dear Someone Special, ❤️</h2>
+
+                        <p>
+                            I don't know whether you realise how special
+                            you are, but sometimes certain people make
+                            life a little more beautiful without even trying.
+                        </p>
+
+                        <p>
+                            This Christmas, I wanted to create something
+                            different. Not an expensive gift, not something
+                            extraordinary, but a little corner of the
+                            internet carrying a genuine wish.
+                        </p>
+
+                        <p>
+                            I hope life gives you everything your heart
+                            quietly wishes for. May you always find reasons
+                            to smile, people who genuinely care, and moments
+                            worth remembering.
+                        </p>
+
+                        <h3>
+                            You matter more than you probably realise. ❤️
+                        </h3>
+
+                        <p>
+                            Merry Christmas! 🎄
+                        </p>
+
+                        <p class="signature">
+                            With warm wishes,<br>
+                            Ayan
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ENVELOPE BODY -->
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="wax-seal">♥</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <p id="envelope-hint" class="envelope-hint">
+            Tap the envelope to open your letter 💌
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Merry Christmas! 🎄</h2>
+
+        <p>Made with ❤️ by Ayan Mahata</p>
+
+    </footer>
+
+
+    <!-- RUNNING SANTA -->
+
+    <div class="santa-container">
+
+        <div class="santa">🎅🏻</div>
+
+    </div>
+    <audio id="christmasMusic" loop>
+    <source src="christmas.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" class="music-button">
+    🎵 Play Christmas Music
+</button>
+
+
+    <script src="script.js"></script>
+
+
+
+</body>
+
+</html>
